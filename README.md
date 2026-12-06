@@ -42,8 +42,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aemehdi&show_icons=true&theme=graywhite&text_color=9EBECB" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aemehdi&theme=graywhite&text_color=9EBECB" width="45%" />
+  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=aemehdi&theme=tokyonight&border_radius=17&short_numbers=true&card_height=191)](https://git.io/streak-stats)
 </p>
 
  <p align="center">
