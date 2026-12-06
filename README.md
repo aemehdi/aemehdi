@@ -19,11 +19,6 @@
    
 <p align="center">
  
- <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,cpp,python,github,html,docker,c,vim" />
-  </a>
-</p>
 
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=git,bash,debian,discord,linux,md,ps,pycharm,raspberrypi,replit,vscode" />
@@ -40,8 +35,9 @@
   <h2> Statues 📊: <h2/>
 </p>
 
-<p align="center">
- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=aemehdi)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<p align="center"> 
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aemehdi&theme=dracula)
+
 </p>
 
 <p align="center">
