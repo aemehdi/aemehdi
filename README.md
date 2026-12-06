@@ -1,5 +1,5 @@
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cabin&size=32&pause=1000&color=3A4D98&center=true&width=435&lines=Hi+there!++I'm+aemehdi.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cabin&size=32&pause=1000&color=FFFFFF&center=true&width=435&lines=Hi+there!++I'm+aemehdi.)](https://git.io/typing-svg)
 
 
 <img align="right" width="50%" src="https://github.com/entlv/entlv/blob/main/images/a0d581666d26dd9c66bf8ed395cba948.gif"/>
@@ -36,7 +36,8 @@
 </p>
 
 <p align="center"> 
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aemehdi&theme=github-compact)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aemehdi&theme=)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aemehdi&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </p>
 
