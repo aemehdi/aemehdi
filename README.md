@@ -42,7 +42,7 @@
 </p>
 
 <p align="center">
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=aemehdi&theme=tokyonight&border_radius=17&short_numbers=true&card_height=191)](https://git.io/streak-stats)
+ <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=aemehdi&theme=tokyonight&border_radius=17&short_numbers=true&card_height=191" alt="GitHub Streak" /></a>
 </p>
 
  <p align="center">
