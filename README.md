@@ -36,7 +36,7 @@
 </p>
 
 <p align="center"> 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aemehdi&theme=dracula)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aemehdi&theme=github-compact)
 
 </p>
 
